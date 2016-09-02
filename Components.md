@@ -13,6 +13,11 @@
 * Ramp (TODO)
 * Random (TODO)
 
+## Sensors
+
+* 
+* PushButton (?) (just a DigitalIn that is debounced by default)
+
 # Sinks
 
 ## Core
@@ -26,8 +31,14 @@
 
 # Filters
 
-* Smoother
-* Normalizer
-* Constrainer
-* Thresholder
-* Rescaler
+## Core
+
+* Smoother (TODO)
+* Normalizer (TODO)
+* Constrainer (TODO)
+* Thresholder (TODO)
+* Rescaler (TODO)
+
+## Extra
+
+* BeatDetector (outputs the BPM) (TODO)

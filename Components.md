@@ -7,9 +7,9 @@
 
 ## Generators
 
-* SquareWave (TODO: rename)
-* TriangleWave (TODO)
-* SineWave (TODO)
+* SquareOsc
+* TriangleOsc
+* SineWaveOsc
 * Ramp (TODO)
 * Random (TODO)
 
@@ -31,17 +31,18 @@
 * SerialOut
 
 ## Extra
-* Oscilloscope (TODO: rename)
+* OscilloscopeOut
 
 # Filters
 
 ## Core
 
-* Smoother (TODO)
-* Normalizer (TODO)
+* Smoother
+* Normalizer
+* AdaptiveNormalizer
 * Constrainer (TODO)
-* Thresholder (TODO)
-* Rescaler (TODO)
+* Thresholder
+* MinMaxRescaler
 
 ## Extra
 

@@ -8,4 +8,4 @@
 * Add a **timer** or a **chronometer** structure
 
 ## Low priority
-* Implement **deboucing**
+* Implement **debouncing**
